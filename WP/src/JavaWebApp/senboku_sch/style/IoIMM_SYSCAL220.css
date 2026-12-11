@@ -1,0 +1,57 @@
+@charset "Shift_JIS";
+
+.title {
+    display: none;
+}
+
+#sidio_proc_dt {
+    font-size: 30px;
+}
+
+/* 2x2 layout (built by IMM_SYSCAL220_user.js): cells top-aligned */
+table.article td {
+    vertical-align: top;
+}
+/* gap between left pair (Fuei2 / Senboku1) and right pair (Senboku2 / note) */
+table.article td.senboku-right-label {
+    padding-left: 24px;
+}
+
+/*
+ * Textareas: line wrapping should match the display screen
+ * (react-calendar: frontend/senboku/week/week_senboku_sch.css .cell-detail).
+ * Same font-family / white-space / break rules as .cell-detail.
+ * The width is adjusted by IMM_SYSCAL220_user.js so that the text area is
+ * exactly WRAP_CHARS em wide (display uses the same em count).
+ * overflow-y: scroll keeps the scrollbar width constant, so the wrap
+ * position does not move when the text becomes long.
+ */
+#sidio_detail_0,
+#sidio_detail_1,
+#sidio_detail_2,
+#sidio_shared_note {
+    width: 220px;
+    height: 250px;
+    font-size: 16px;
+    line-height: 1.5;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    white-space: pre-wrap;
+    word-break: break-word;
+    overflow-wrap: anywhere;
+    overflow-x: hidden;
+    overflow-y: scroll;
+    resize: vertical;
+}
+
+/* label text before early-shift select (U+65E9 U+51FA AM U+6642 U+9593 U+FF1A) */
+#sidio_time_0_field::before,
+#sidio_time_1_field::before,
+#sidio_time_2_field::before {
+    content: "\65E9\51FA AM \6642\9593\FF1A";
+    font-size: 15px;
+}
+#sidio_time_0_field,
+#sidio_time_1_field,
+#sidio_time_2_field {
+    margin-bottom: 4px;
+}

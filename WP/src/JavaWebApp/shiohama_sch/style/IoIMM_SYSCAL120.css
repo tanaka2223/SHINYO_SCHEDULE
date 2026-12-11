@@ -1,0 +1,23 @@
+@charset "Shift_JIS";
+
+
+.title {
+    display: none;
+}
+
+#sidio_title {
+    height: 114px;
+    width: 257px;
+	font-size: 22px;
+}
+
+#sidio_title_nm {
+    width: 685px;
+    /*height: 101px;*/
+    height: 120px;
+	font-size: 15px;
+}
+
+#sidio_proc_dt{
+    font-size:30px;
+}

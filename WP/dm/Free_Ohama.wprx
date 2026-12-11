@@ -1,0 +1,105 @@
+<?xml version = "1.0"  encoding = "UTF-8" ?>
+  <dm>
+    <tool-version>2.6.2.0</tool-version>
+    <code>Free_Ohama</code>
+    <name>フリー入力</name>
+    <is-disable>false</is-disable>
+    <creator>eclipse</creator>
+    <create-time>2026-07-31 14:35:11.0</create-time>
+    <dm-item-list>
+      <dm-item>
+        <dm-code>Free_Ohama</dm-code>
+        <code>Id</code>
+        <name>id</name>
+        <length>3</length>
+        <byteSize>0</byteSize>
+        <scale>0</scale>
+        <is-nullable>false</is-nullable>
+        <key-group>1</key-group>
+        <data-type>NUM</data-type>
+        <is-disable>false</is-disable>
+        <creator>eclipse</creator>
+        <create-time>2026-07-31 14:37:29.0</create-time>
+        <dm-item-prop-list/>
+      </dm-item>
+      <dm-item>
+        <dm-code>Free_Ohama</dm-code>
+        <code>Detail</code>
+        <name>詳細</name>
+        <length>2000</length>
+        <byteSize>0</byteSize>
+        <scale>0</scale>
+        <is-nullable>true</is-nullable>
+        <key-group>0</key-group>
+        <data-type>TEXT</data-type>
+        <is-disable>false</is-disable>
+        <creator>eclipse</creator>
+        <create-time>2026-07-31 15:50:57.0</create-time>
+        <dm-item-prop-list/>
+      </dm-item>
+    </dm-item-list>
+    <dm-ope-list>
+      <dm-ope>
+        <code>INS010</code>
+        <dm-code>Free_Ohama</dm-code>
+        <name>登録処理</name>
+        <type>INSERT</type>
+        <is-commit>false</is-commit>
+        <is-disable>false</is-disable>
+        <creator>eclipse</creator>
+        <create-time>2026-07-31 14:38:48.0</create-time>
+        <dm-ope-logic-list>
+          <dm-ope-logic>
+            <dm-code>Free_Ohama</dm-code>
+            <dm-ope-code>INS010</dm-ope-code>
+            <dm-item-code>Id</dm-item-code>
+            <statement>1</statement>
+            <is-disable>false</is-disable>
+            <creator>eclipse</creator>
+            <create-time>2026-07-31 16:11:34.0</create-time>
+          </dm-ope-logic>
+          <dm-ope-logic>
+            <dm-code>Free_Ohama</dm-code>
+            <dm-ope-code>INS010</dm-ope-code>
+            <dm-item-code>Detail</dm-item-code>
+            <statement>TEXT(@2)</statement>
+            <is-disable>false</is-disable>
+            <creator>eclipse</creator>
+            <create-time>2026-07-31 16:39:44.0</create-time>
+          </dm-ope-logic>
+        </dm-ope-logic-list>
+      </dm-ope>
+      <dm-ope>
+        <code>UPD010</code>
+        <dm-code>Free_Ohama</dm-code>
+        <name>更新処理</name>
+        <type>UPDATE</type>
+        <condition>Id = NUM(@1)</condition>
+        <is-commit>false</is-commit>
+        <is-disable>false</is-disable>
+        <creator>eclipse</creator>
+        <create-time>2026-07-31 14:38:48.0</create-time>
+        <dm-ope-logic-list>
+          <dm-ope-logic>
+            <dm-code>Free_Ohama</dm-code>
+            <dm-ope-code>UPD010</dm-ope-code>
+            <dm-item-code>Id</dm-item-code>
+            <statement>NUM(@1)</statement>
+            <is-disable>false</is-disable>
+            <creator>eclipse</creator>
+            <create-time>2026-07-31 14:38:48.0</create-time>
+          </dm-ope-logic>
+          <dm-ope-logic>
+            <dm-code>Free_Ohama</dm-code>
+            <dm-ope-code>UPD010</dm-ope-code>
+            <dm-item-code>Detail</dm-item-code>
+            <statement>TEXT(@2)</statement>
+            <is-disable>false</is-disable>
+            <creator>eclipse</creator>
+            <create-time>2026-07-31 15:51:54.0</create-time>
+          </dm-ope-logic>
+        </dm-ope-logic-list>
+      </dm-ope>
+    </dm-ope-list>
+    <dm-prop-list/>
+  </dm>

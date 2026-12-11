@@ -1,0 +1,62 @@
+/*“o˜^€–Ú‚Ì—v‘f*/
+#sidmanufacturer_in{
+	width:362px;
+}
+#sidasset_no_in,#sidasset_name_in,
+#sidpurchase_date_in,#sidmemo_in{
+	width:350px;
+}
+.sidmanufacturer_in_label,.sidasset_no_in_label,
+.sidasset_name_in_label,.sidpurchase_date_in_label,
+.sidmemo_in_label{
+	width:100px;
+	text-align:center;
+}
+#sidmemo_in_label{
+	position:relative;
+	top:13px;
+}
+/*‚±‚±‚©‚çˆê——€–Ú‚Ì—v‘f*/
+#TH_g_unnamed_8 {
+    table-layout: fixed;
+    width: 1200px;
+}
+#sidG_UNNAMED_8_status_COLGROUP {
+    width: 6%;
+}
+input[name="_eventaddline_g_unnamed_8"]{
+	width:10px;
+}
+#sidmanufacturer_out_COLGROUP {
+    width: 18%;
+}
+*[id$="sidmanufacturer_out"]{
+	width:204px;
+}
+#sidasset_no_out_COLGROUP {
+    width: 7%
+}
+*[id$="sidasset_no_out"]{
+	width:70px;
+}
+#sidasset_name_out_COLGROUP {
+    width: 18%;
+}
+*[id$="sidasset_name_out"]{
+	width:200px;
+}
+#sidpurchase_date_out_COLGROUP {
+    width: 13%;
+}
+*[id$="sidpurchase_date_out"]{
+	width:90px;
+}
+#sidfour_years_passed_out_COLGROUP {
+    width: 7%;
+}
+#sidmemo_out_COLGROUP {
+    width: 30%;
+}
+*[id$="sidmemo_out"]{
+	width:345px;
+}

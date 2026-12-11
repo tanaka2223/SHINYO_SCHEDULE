@@ -1,0 +1,66 @@
+<?xml version = "1.0"  encoding = "UTF-8" ?>
+  <msg-list>
+    <msg>
+      <tool-version>2.6.2.0</tool-version>
+      <code>CON_DELETE</code>
+      <type>WARN</type>
+      <message>情報を削除しますか。</message>
+      <is-disable>false</is-disable>
+      <creator>eclipse</creator>
+      <create-time>2025-04-08 17:24:45.0</create-time>
+    </msg>
+    <msg>
+      <tool-version>2.6.2.0</tool-version>
+      <code>SP_ERROR</code>
+      <type>ERROR</type>
+      <message>エラーが発生しました。エラーコード:{1}</message>
+      <is-disable>false</is-disable>
+      <creator>eclipse</creator>
+      <create-time>2025-04-18 14:45:36.0</create-time>
+    </msg>
+    <msg>
+      <tool-version>2.6.2.0</tool-version>
+      <code>SP_ERROR_DUPLICATION</code>
+      <type>ERROR</type>
+      <message>社員番号が重複しています。</message>
+      <is-disable>false</is-disable>
+      <creator>eclipse</creator>
+      <create-time>2025-04-18 16:26:22.0</create-time>
+    </msg>
+    <msg>
+      <tool-version>2.6.2.0</tool-version>
+      <code>SP_NOT_ENTERED</code>
+      <type>WARN</type>
+      <message>いずれかの項目に入力を行ってください。</message>
+      <is-disable>false</is-disable>
+      <creator>eclipse</creator>
+      <create-time>2025-04-21 10:48:18.0</create-time>
+    </msg>
+    <msg>
+      <tool-version>2.6.2.0</tool-version>
+      <code>MS365_LICENSE_CHECK</code>
+      <type>WARN</type>
+      <message>ライセンス:BasicとStandardは同時に選択できません。</message>
+      <is-disable>false</is-disable>
+      <creator>eclipse</creator>
+      <create-time>2025-04-22 13:40:02.0</create-time>
+    </msg>
+    <msg>
+      <tool-version>2.6.2.0</tool-version>
+      <code>UPD_SUCCESS</code>
+      <type>INFO</type>
+      <message>更新が完了しました。</message>
+      <is-disable>false</is-disable>
+      <creator>eclipse</creator>
+      <create-time>2025-04-28 16:18:53.0</create-time>
+    </msg>
+    <msg>
+      <tool-version>2.6.2.0</tool-version>
+      <code>INS_SUCCESS</code>
+      <type>INFO</type>
+      <message>登録が完了しました。</message>
+      <is-disable>false</is-disable>
+      <creator>eclipse</creator>
+      <create-time>2025-04-28 16:25:14.0</create-time>
+    </msg>
+  </msg-list>

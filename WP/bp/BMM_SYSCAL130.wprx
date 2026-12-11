@@ -1,0 +1,98 @@
+<?xml version = "1.0"  encoding = "UTF-8" ?>
+  <bp>
+    <tool-version>2.6.2.0</tool-version>
+    <code>BMM_SYSCAL130</code>
+    <name>塩浜フリー入力登録/更新</name>
+    <is-commit>false</is-commit>
+    <is-disable>false</is-disable>
+    <creator>eclipse</creator>
+    <create-time>2022-06-08 16:59:53.0</create-time>
+    <bp-logic-list>
+      <bp-logic>
+        <bp-code>BMM_SYSCAL130</bp-code>
+        <level>0</level>
+        <ctrl-code>ARG</ctrl-code>
+        <func-code>NUM</func-code>
+        <work-code>id</work-code>
+        <is-disable>false</is-disable>
+        <creator>eclipse</creator>
+        <create-time>2025-11-16 21:13:56.0</create-time>
+      </bp-logic>
+      <bp-logic>
+        <bp-code>BMM_SYSCAL130</bp-code>
+        <level>0</level>
+        <ctrl-code>ARG</ctrl-code>
+        <func-code>TEXT</func-code>
+        <work-code>detail</work-code>
+        <is-disable>false</is-disable>
+        <creator>eclipse</creator>
+        <create-time>2026-07-31 16:10:43.0</create-time>
+      </bp-logic>
+      <bp-logic>
+        <bp-code>BMM_SYSCAL130</bp-code>
+        <level>0</level>
+        <ctrl-code>COMMENT</ctrl-code>
+        <param>■登録処理</param>
+        <is-disable>false</is-disable>
+        <creator>eclipse</creator>
+        <create-time>2022-06-08 17:03:29.0</create-time>
+      </bp-logic>
+      <bp-logic>
+        <bp-code>BMM_SYSCAL130</bp-code>
+        <level>0</level>
+        <ctrl-code>IF</ctrl-code>
+        <param>@ACTION = 'ACT_INSERT'</param>
+        <is-disable>false</is-disable>
+        <creator>eclipse</creator>
+        <create-time>2022-06-08 17:03:29.0</create-time>
+      </bp-logic>
+      <bp-logic>
+        <bp-code>BMM_SYSCAL130</bp-code>
+        <level>1</level>
+        <ctrl-code>CALL</ctrl-code>
+        <dm-code>Free_Shiohama</dm-code>
+        <func-code>INS010</func-code>
+        <param>_ARG_.id,_ARG_.detail</param>
+        <is-disable>false</is-disable>
+        <creator>eclipse</creator>
+        <create-time>2022-06-08 17:04:50.0</create-time>
+      </bp-logic>
+      <bp-logic>
+        <bp-code>BMM_SYSCAL130</bp-code>
+        <level>1</level>
+        <ctrl-code>COMMENT</ctrl-code>
+        <param>■更新処理</param>
+        <is-disable>false</is-disable>
+        <creator>eclipse</creator>
+        <create-time>2022-06-08 17:03:29.0</create-time>
+      </bp-logic>
+      <bp-logic>
+        <bp-code>BMM_SYSCAL130</bp-code>
+        <level>0</level>
+        <ctrl-code>ELSEIF</ctrl-code>
+        <param>@ACTION = 'ACT_UPDATE'</param>
+        <is-disable>false</is-disable>
+        <creator>eclipse</creator>
+        <create-time>2022-06-08 17:03:29.0</create-time>
+      </bp-logic>
+      <bp-logic>
+        <bp-code>BMM_SYSCAL130</bp-code>
+        <level>1</level>
+        <ctrl-code>CALL</ctrl-code>
+        <dm-code>Free_Shiohama</dm-code>
+        <func-code>UPD010</func-code>
+        <param>_ARG_.id,_ARG_.detail</param>
+        <is-disable>false</is-disable>
+        <creator>eclipse</creator>
+        <create-time>2022-06-08 17:06:00.0</create-time>
+      </bp-logic>
+      <bp-logic>
+        <bp-code>BMM_SYSCAL130</bp-code>
+        <level>0</level>
+        <ctrl-code>END</ctrl-code>
+        <is-disable>false</is-disable>
+        <creator>eclipse</creator>
+        <create-time>2022-06-08 17:03:29.0</create-time>
+      </bp-logic>
+    </bp-logic-list>
+  </bp>

@@ -1,0 +1,53 @@
+<?xml version = "1.0"  encoding = "UTF-8" ?>
+  <bp>
+    <tool-version>2.6.2.0</tool-version>
+    <code>BMM_SYSCAL220</code>
+    <name>泉北カレンダー登録処理</name>
+    <is-commit>false</is-commit>
+    <is-disable>false</is-disable>
+    <creator>eclipse</creator>
+    <create-time>2026-11-05 00:00:00.0</create-time>
+    <bp-logic-list>
+      <bp-logic>
+        <bp-code>BMM_SYSCAL220</bp-code>
+        <level>0</level>
+        <ctrl-code>IN</ctrl-code>
+        <dm-code>DPMM_SYSCAL220</dm-code>
+        <work-code>IN_REC</work-code>
+        <is-disable>false</is-disable>
+        <creator>eclipse</creator>
+        <create-time>2026-11-05 00:00:00.0</create-time>
+      </bp-logic>
+      <bp-logic>
+        <bp-code>BMM_SYSCAL220</bp-code>
+        <level>0</level>
+        <ctrl-code>ARG</ctrl-code>
+        <func-code>NUM</func-code>
+        <work-code>del_flg</work-code>
+        <is-disable>false</is-disable>
+        <creator>eclipse</creator>
+        <create-time>2026-11-05 00:00:00.0</create-time>
+      </bp-logic>
+      <bp-logic>
+        <bp-code>BMM_SYSCAL220</bp-code>
+        <level>0</level>
+        <ctrl-code>COMMENT</ctrl-code>
+        <param>■登録・更新・削除処理(Warehouse_Senboku/Section_Senbokuをストアドで一括更新。del_flg=1で削除)</param>
+        <is-disable>false</is-disable>
+        <creator>eclipse</creator>
+        <create-time>2026-11-05 00:00:00.0</create-time>
+      </bp-logic>
+      <bp-logic>
+        <bp-code>BMM_SYSCAL220</bp-code>
+        <level>0</level>
+        <ctrl-code>CALL</ctrl-code>
+        <dm-code>@DM_SP_RETURN</dm-code>
+        <func-code>PMM_UPD_SYSCAL110</func-code>
+        <param>IN_REC,_ARG_.del_flg</param>
+        <work-code>SP_RESULT</work-code>
+        <is-disable>false</is-disable>
+        <creator>eclipse</creator>
+        <create-time>2026-11-05 00:00:00.0</create-time>
+      </bp-logic>
+    </bp-logic-list>
+  </bp>

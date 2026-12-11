@@ -1,0 +1,31 @@
+#sidmail_address,#siddomain,#sidpassword,#sidmemo_in{
+	width:350px;
+}
+#sidmemo_in{
+	width:350px;
+}
+.sidmail_address_label,.sidpassword_label{
+	text-align:center;
+}
+.sidlicense1_label{
+	text-align:center;
+	width:115px;
+}
+[class$="_label"]:not(a){
+	width:115px;
+}
+span[class="TEXT NOWRAP"]{
+	width:120px;
+}
+.sidmemo_in_label{
+	position:relative;
+	bottom:3px;
+	width:115px;
+	height:77px !important;
+	text-align:center;
+	height: 80px;
+}
+#sidmemo_in_label{
+	position:relative;
+	top:23px;
+}

@@ -1,0 +1,29 @@
+<?xml version = "1.0"  encoding = "UTF-8" ?>
+  <app>
+    <tool-version>2.6.2.0</tool-version>
+    <code>senboku_sch</code>
+    <name>泉北スケジュール</name>
+    <type>web</type>
+    <default-io-code>IMM_SYSCAL210</default-io-code>
+    <default-io-param>TEXT(LEFT(FORMATDATE(@TODAY,3),6))</default-io-param>
+    <is-single-language>true</is-single-language>
+    <is-disable>false</is-disable>
+    <creator>eclipse</creator>
+    <create-time>2026-11-05 00:00:00.0</create-time>
+    <app-io-list>
+      <app-io>
+        <app-code>senboku_sch</app-code>
+        <io-code>IMM_SYSCAL210</io-code>
+        <is-disable>false</is-disable>
+        <creator>eclipse</creator>
+        <create-time>2026-11-05 00:00:00.0</create-time>
+      </app-io>
+      <app-io>
+        <app-code>senboku_sch</app-code>
+        <io-code>IMM_SYSCAL220</io-code>
+        <is-disable>false</is-disable>
+        <creator>eclipse</creator>
+        <create-time>2026-11-05 00:00:00.0</create-time>
+      </app-io>
+    </app-io-list>
+  </app>

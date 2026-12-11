@@ -1,0 +1,46 @@
+<?xml version = "1.0"  encoding = "UTF-8" ?>
+  <DbInfoList>
+    <tool-version>2.6.2.0</tool-version>
+    <dataSourceDbList/>
+    <defaultDbCode>maruzen</defaultDbCode>
+    <jdbcDbList>
+      <jdbcDb>
+        <activeCount>10</activeCount>
+        <code>maruzen</code>
+        <connectUrl>jdbc:sqlserver://172.20.100.61;DatabaseName=maruzen</connectUrl>
+        <createTime>2026-07-30 11:30:25.0</createTime>
+        <creator>eclipse</creator>
+        <dbName>maruzen</dbName>
+        <dbType>mssqlserver</dbType>
+        <delimiter>go</delimiter>
+        <disable>true</disable>
+        <driverName>com.microsoft.sqlserver.jdbc.SQLServerDriver</driverName>
+        <encoding>Windows-31J</encoding>
+        <name>maruzen(テスト)</name>
+        <password>********</password>
+        <schemaGenerated>false</schemaGenerated>
+        <toolVersion>2.6.2.0</toolVersion>
+        <userId>sa</userId>
+        <waitTime>180000</waitTime>
+      </jdbcDb>
+      <jdbcDb>
+        <activeCount>10</activeCount>
+        <code>maruzen</code>
+        <connectUrl>jdbc:sqlserver://172.20.0.61;DatabaseName=maruzen</connectUrl>
+        <createTime>2026-07-30 11:30:25.0</createTime>
+        <creator>eclipse</creator>
+        <dbName>maruzen</dbName>
+        <dbType>mssqlserver</dbType>
+        <delimiter>go</delimiter>
+        <disable>false</disable>
+        <driverName>com.microsoft.sqlserver.jdbc.SQLServerDriver</driverName>
+        <encoding>Windows-31J</encoding>
+        <name>maruzen(本番)</name>
+        <password>********</password>
+        <schemaGenerated>false</schemaGenerated>
+        <toolVersion>2.6.2.0</toolVersion>
+        <userId>sa</userId>
+        <waitTime>180000</waitTime>
+      </jdbcDb>
+    </jdbcDbList>
+  </DbInfoList>

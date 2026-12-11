@@ -1,0 +1,195 @@
+<?xml version = "1.0"  encoding = "UTF-8" ?>
+  <dm>
+    <tool-version>2.6.2.0</tool-version>
+    <code>Events_Shiohama</code>
+    <name>塩浜カレンダーテーブル</name>
+    <is-disable>false</is-disable>
+    <creator>sakata</creator>
+    <create-time>2022-06-07 14:13:48.0</create-time>
+    <dm-item-list>
+      <dm-item>
+        <dm-code>Events_Shiohama</dm-code>
+        <code>EventId</code>
+        <name>イベントID</name>
+        <length>9</length>
+        <byteSize>0</byteSize>
+        <scale>0</scale>
+        <is-nullable>false</is-nullable>
+        <key-group>1</key-group>
+        <data-type>NUM</data-type>
+        <is-disable>false</is-disable>
+        <creator>eclipse</creator>
+        <create-time>2025-11-16 20:33:12.0</create-time>
+        <dm-item-prop-list/>
+      </dm-item>
+      <dm-item>
+        <dm-code>Events_Shiohama</dm-code>
+        <code>Title</code>
+        <name>タイトル</name>
+        <length>500</length>
+        <byteSize>0</byteSize>
+        <scale>0</scale>
+        <is-nullable>true</is-nullable>
+        <key-group>0</key-group>
+        <data-type>TEXT</data-type>
+        <is-disable>false</is-disable>
+        <creator>eclipse</creator>
+        <create-time>2025-11-16 20:33:12.0</create-time>
+        <dm-item-prop-list/>
+      </dm-item>
+      <dm-item>
+        <dm-code>Events_Shiohama</dm-code>
+        <code>StartDate</code>
+        <name>日付</name>
+        <length>0</length>
+        <byteSize>0</byteSize>
+        <scale>0</scale>
+        <is-nullable>true</is-nullable>
+        <key-group>0</key-group>
+        <data-type>DATE</data-type>
+        <is-disable>false</is-disable>
+        <creator>eclipse</creator>
+        <create-time>2025-11-16 20:33:12.0</create-time>
+        <dm-item-prop-list/>
+      </dm-item>
+      <dm-item>
+        <dm-code>Events_Shiohama</dm-code>
+        <code>EndDate</code>
+        <name>日付2</name>
+        <length>0</length>
+        <byteSize>0</byteSize>
+        <scale>0</scale>
+        <is-nullable>true</is-nullable>
+        <key-group>0</key-group>
+        <data-type>DATE</data-type>
+        <is-disable>false</is-disable>
+        <creator>eclipse</creator>
+        <create-time>2025-11-16 20:33:12.0</create-time>
+        <dm-item-prop-list/>
+      </dm-item>
+      <dm-item>
+        <dm-code>Events_Shiohama</dm-code>
+        <code>Description</code>
+        <name>詳細</name>
+        <length>500</length>
+        <byteSize>0</byteSize>
+        <scale>0</scale>
+        <is-nullable>true</is-nullable>
+        <key-group>0</key-group>
+        <data-type>TEXT</data-type>
+        <is-disable>false</is-disable>
+        <creator>eclipse</creator>
+        <create-time>2025-11-16 20:33:12.0</create-time>
+        <dm-item-prop-list/>
+      </dm-item>
+    </dm-item-list>
+    <dm-ope-list>
+      <dm-ope>
+        <code>INS010</code>
+        <dm-code>Events_Shiohama</dm-code>
+        <name>登録処理</name>
+        <type>INSERT</type>
+        <is-commit>false</is-commit>
+        <is-disable>false</is-disable>
+        <creator>eclipse</creator>
+        <create-time>2025-11-16 20:41:25.0</create-time>
+        <dm-ope-logic-list>
+          <dm-ope-logic>
+            <dm-code>Events_Shiohama</dm-code>
+            <dm-ope-code>INS010</dm-ope-code>
+            <dm-item-code>EventId</dm-item-code>
+            <statement>NULLVAL(NUM(@1),0) +1</statement>
+            <is-disable>false</is-disable>
+            <creator>eclipse</creator>
+            <create-time>2025-11-16 21:14:31.0</create-time>
+          </dm-ope-logic>
+          <dm-ope-logic>
+            <dm-code>Events_Shiohama</dm-code>
+            <dm-ope-code>INS010</dm-ope-code>
+            <dm-item-code>Title</dm-item-code>
+            <statement>_IN_._ITEM_</statement>
+            <is-disable>false</is-disable>
+            <creator>eclipse</creator>
+            <create-time>2025-11-16 21:14:31.0</create-time>
+          </dm-ope-logic>
+          <dm-ope-logic>
+            <dm-code>Events_Shiohama</dm-code>
+            <dm-ope-code>INS010</dm-ope-code>
+            <dm-item-code>StartDate</dm-item-code>
+            <statement>_IN_._ITEM_</statement>
+            <is-disable>false</is-disable>
+            <creator>eclipse</creator>
+            <create-time>2025-11-16 20:41:25.0</create-time>
+          </dm-ope-logic>
+          <dm-ope-logic>
+            <dm-code>Events_Shiohama</dm-code>
+            <dm-ope-code>INS010</dm-ope-code>
+            <dm-item-code>Description</dm-item-code>
+            <statement>_IN_._ITEM_</statement>
+            <is-disable>false</is-disable>
+            <creator>eclipse</creator>
+            <create-time>2025-11-16 20:41:25.0</create-time>
+          </dm-ope-logic>
+        </dm-ope-logic-list>
+      </dm-ope>
+      <dm-ope>
+        <code>UPD010</code>
+        <dm-code>Events_Shiohama</dm-code>
+        <name>更新処理</name>
+        <type>UPDATE</type>
+        <condition>EventId = _IN_.EventId</condition>
+        <is-commit>false</is-commit>
+        <is-disable>false</is-disable>
+        <creator>eclipse</creator>
+        <create-time>2025-11-16 20:41:25.0</create-time>
+        <dm-ope-logic-list>
+          <dm-ope-logic>
+            <dm-code>Events_Shiohama</dm-code>
+            <dm-ope-code>UPD010</dm-ope-code>
+            <dm-item-code>Title</dm-item-code>
+            <statement>_IN_._ITEM_</statement>
+            <is-disable>false</is-disable>
+            <creator>eclipse</creator>
+            <create-time>2025-11-16 20:42:43.0</create-time>
+          </dm-ope-logic>
+          <dm-ope-logic>
+            <dm-code>Events_Shiohama</dm-code>
+            <dm-ope-code>UPD010</dm-ope-code>
+            <dm-item-code>StartDate</dm-item-code>
+            <statement>_IN_._ITEM_</statement>
+            <is-disable>false</is-disable>
+            <creator>eclipse</creator>
+            <create-time>2025-11-16 20:42:43.0</create-time>
+          </dm-ope-logic>
+          <dm-ope-logic>
+            <dm-code>Events_Shiohama</dm-code>
+            <dm-ope-code>UPD010</dm-ope-code>
+            <dm-item-code>Description</dm-item-code>
+            <statement>_IN_._ITEM_</statement>
+            <is-disable>false</is-disable>
+            <creator>eclipse</creator>
+            <create-time>2025-11-16 20:42:43.0</create-time>
+          </dm-ope-logic>
+        </dm-ope-logic-list>
+      </dm-ope>
+      <dm-ope>
+        <code>ERA010</code>
+        <dm-code>Events_Shiohama</dm-code>
+        <name>削除処理</name>
+        <type>ERASE</type>
+        <condition>EventId = _IN_.EventId</condition>
+        <is-commit>false</is-commit>
+        <is-disable>false</is-disable>
+        <creator>eclipse</creator>
+        <create-time>2025-11-16 20:41:25.0</create-time>
+        <dm-ope-logic-list/>
+      </dm-ope>
+    </dm-ope-list>
+    <dm-prop-list>
+      <dm-prop>
+        <key>targetDb</key>
+        <value>maruzen</value>
+        <is-disable>false</is-disable>
+      </dm-prop>
+    </dm-prop-list>
+  </dm>

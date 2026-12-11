@@ -1,0 +1,22 @@
+#sidcareer_s,#sidcareer_t{
+	width:362px;
+}
+#sidphone_number_s,#sidmemo_s,
+#sidphone_number_t,#sidmemo_t{
+	width:350px;
+}
+.sidcareer_s_label,.sidphone_number_s_label,
+.sidcareer_t_label,.sidphone_number_t_label{
+	text-align:center;
+}
+.sidmemo_s_label,.sidmemo_t_label{
+	position:relative;
+	bottom:3px;
+	height:77px !important;
+	text-align:center;
+	height: 80px;
+}
+#sidmemo_s_label,#sidmemo_t_label{
+	position:relative;
+	top:22px;
+}

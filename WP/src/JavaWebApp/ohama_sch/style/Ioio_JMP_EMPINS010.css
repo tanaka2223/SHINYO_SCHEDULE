@@ -1,0 +1,19 @@
+#sidemp_no,#sidemp_name_sei,#sidemp_name_mei,
+#sidemp_name_kana_sei,#sidemp_name_kana_mei,#sidmemo{
+	width:350px;
+}
+#siddepartment{
+	width:361px;
+}
+.sidemp_no_label,.sidemp_name_sei_label,.sidemp_name_mei_label,
+.sidemp_name_kana_sei_label,.sidemp_name_kana_mei_label,.siddepartment_label{
+	text-align:center;
+}
+.sidmemo_label{
+	width:99px;
+    text-align:center;
+}
+#sidmemo_label{
+	position:relative;
+	top:23px;
+}

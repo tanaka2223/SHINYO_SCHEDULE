@@ -1,0 +1,149 @@
+<?xml version = "1.0"  encoding = "UTF-8" ?>
+  <bp>
+    <tool-version>2.6.2.0</tool-version>
+    <code>BMM_SYSCAL120</code>
+    <name>塩浜休日カレンダー登録処理</name>
+    <is-commit>false</is-commit>
+    <is-disable>false</is-disable>
+    <creator>eclipse</creator>
+    <create-time>2022-06-08 16:59:53.0</create-time>
+    <bp-logic-list>
+      <bp-logic>
+        <bp-code>BMM_SYSCAL120</bp-code>
+        <level>0</level>
+        <ctrl-code>IN</ctrl-code>
+        <dm-code>Events_Shiohama</dm-code>
+        <work-code>IN_REC</work-code>
+        <is-disable>false</is-disable>
+        <creator>eclipse</creator>
+        <create-time>2022-06-08 17:03:29.0</create-time>
+      </bp-logic>
+      <bp-logic>
+        <bp-code>BMM_SYSCAL120</bp-code>
+        <level>0</level>
+        <ctrl-code>ARG</ctrl-code>
+        <func-code>NUM</func-code>
+        <work-code>max_id</work-code>
+        <is-disable>false</is-disable>
+        <creator>eclipse</creator>
+        <create-time>2025-11-16 21:13:56.0</create-time>
+      </bp-logic>
+      <bp-logic>
+        <bp-code>BMM_SYSCAL120</bp-code>
+        <level>0</level>
+        <ctrl-code>COMMENT</ctrl-code>
+        <param>■登録処理</param>
+        <is-disable>false</is-disable>
+        <creator>eclipse</creator>
+        <create-time>2022-06-08 17:03:29.0</create-time>
+      </bp-logic>
+      <bp-logic>
+        <bp-code>BMM_SYSCAL120</bp-code>
+        <level>0</level>
+        <ctrl-code>IF</ctrl-code>
+        <param>@ACTION = 'ACT_INSERT'</param>
+        <is-disable>false</is-disable>
+        <creator>eclipse</creator>
+        <create-time>2022-06-08 17:03:29.0</create-time>
+      </bp-logic>
+      <bp-logic>
+        <bp-code>BMM_SYSCAL120</bp-code>
+        <level>1</level>
+        <ctrl-code>CALL</ctrl-code>
+        <dm-code>Events_Shiohama</dm-code>
+        <func-code>INS010</func-code>
+        <param>IN_REC,_ARG_.max_id</param>
+        <is-disable>false</is-disable>
+        <creator>eclipse</creator>
+        <create-time>2022-06-08 17:04:50.0</create-time>
+      </bp-logic>
+      <bp-logic>
+        <bp-code>BMM_SYSCAL120</bp-code>
+        <level>1</level>
+        <ctrl-code>CALL</ctrl-code>
+        <dm-code>Events_Shiohama</dm-code>
+        <func-code>@MOVE</func-code>
+        <param>EventId:_ARG_.max_id +1</param>
+        <work-code>OUT_REC</work-code>
+        <is-disable>false</is-disable>
+        <creator>eclipse</creator>
+        <create-time>2025-11-16 21:28:10.0</create-time>
+      </bp-logic>
+      <bp-logic>
+        <bp-code>BMM_SYSCAL120</bp-code>
+        <level>1</level>
+        <ctrl-code>COMMENT</ctrl-code>
+        <param>■更新処理</param>
+        <is-disable>false</is-disable>
+        <creator>eclipse</creator>
+        <create-time>2022-06-08 17:03:29.0</create-time>
+      </bp-logic>
+      <bp-logic>
+        <bp-code>BMM_SYSCAL120</bp-code>
+        <level>0</level>
+        <ctrl-code>ELSEIF</ctrl-code>
+        <param>@ACTION = 'ACT_UPDATE'</param>
+        <is-disable>false</is-disable>
+        <creator>eclipse</creator>
+        <create-time>2022-06-08 17:03:29.0</create-time>
+      </bp-logic>
+      <bp-logic>
+        <bp-code>BMM_SYSCAL120</bp-code>
+        <level>1</level>
+        <ctrl-code>CALL</ctrl-code>
+        <dm-code>Events_Shiohama</dm-code>
+        <func-code>UPD010</func-code>
+        <param>IN_REC</param>
+        <is-disable>false</is-disable>
+        <creator>eclipse</creator>
+        <create-time>2022-06-08 17:06:00.0</create-time>
+      </bp-logic>
+      <bp-logic>
+        <bp-code>BMM_SYSCAL120</bp-code>
+        <level>1</level>
+        <ctrl-code>COMMENT</ctrl-code>
+        <param>■削除処理</param>
+        <is-disable>false</is-disable>
+        <creator>eclipse</creator>
+        <create-time>2022-06-08 17:03:29.0</create-time>
+      </bp-logic>
+      <bp-logic>
+        <bp-code>BMM_SYSCAL120</bp-code>
+        <level>0</level>
+        <ctrl-code>ELSEIF</ctrl-code>
+        <param>@ACTION = 'ACT_DELETE'</param>
+        <is-disable>false</is-disable>
+        <creator>eclipse</creator>
+        <create-time>2022-06-08 17:03:29.0</create-time>
+      </bp-logic>
+      <bp-logic>
+        <bp-code>BMM_SYSCAL120</bp-code>
+        <level>1</level>
+        <ctrl-code>CALL</ctrl-code>
+        <dm-code>Events_Shiohama</dm-code>
+        <func-code>ERA010</func-code>
+        <param>IN_REC</param>
+        <is-disable>false</is-disable>
+        <creator>eclipse</creator>
+        <create-time>2022-06-08 17:06:00.0</create-time>
+      </bp-logic>
+      <bp-logic>
+        <bp-code>BMM_SYSCAL120</bp-code>
+        <level>0</level>
+        <ctrl-code>END</ctrl-code>
+        <is-disable>false</is-disable>
+        <creator>eclipse</creator>
+        <create-time>2022-06-08 17:03:29.0</create-time>
+      </bp-logic>
+      <bp-logic>
+        <bp-code>BMM_SYSCAL120</bp-code>
+        <level>0</level>
+        <ctrl-code>OUT</ctrl-code>
+        <dm-code>Events_Shiohama</dm-code>
+        <work-code>OUT_REC</work-code>
+        <is-disable>false</is-disable>
+        <creator>eclipse</creator>
+        <create-time>2025-11-16 21:30:36.0</create-time>
+      </bp-logic>
+    </bp-logic-list>
+  </bp>

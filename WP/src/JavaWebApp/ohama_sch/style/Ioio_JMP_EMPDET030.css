@@ -1,0 +1,25 @@
+#sidtype,#sidversion{
+	width:362px;
+}
+#sidserial_no,#sidmemo_in,#sidold_serial_no{
+	width:350px;
+}
+.sidtype_label,.sidserial_no_label,.sidold_serial_no_label,
+.sidversion_label{
+	text-align:center;
+}
+[class$="_label"]:not(a){
+	width:115px;
+}
+.sidmemo_in_label{
+	position:relative;
+	bottom:3px;
+	width:115px;
+	height:77px !important;
+	text-align:center;
+	height: 80px;
+}
+#sidmemo_in_label{
+	position:relative;
+	top:23px;
+}

@@ -1,0 +1,11 @@
+#_emp_no_in_str_label,#_emp_name_in_str_label,
+#_department_in_str_label,#_emp_name_kana_in_str_label{
+	width:130px;
+	text-align:center;
+}
+#sidemp_no_in,#sidemp_name_in,#sidemp_name_kana_in{
+	width:400px;
+}
+#siddepartment_in{
+	width:412px;
+}

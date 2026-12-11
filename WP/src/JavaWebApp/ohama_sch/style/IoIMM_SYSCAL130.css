@@ -1,0 +1,107 @@
+﻿@charset "Shift_JIS";
+
+#sido_title {
+	font-weight:bold;
+	font-size:20px;
+	width:200px;
+	height:30px;
+	text-align:center;
+	background-color:#dbedff;
+	color: #004a95;
+	padding-top:10px;
+	display:block;
+	border: 1px solid #004a95;
+	margin-left: -3px;
+}
+/************************************************
+* �ｽ�ｽO�ｽ�ｽ�ｽ�ｽ�ｽ�ｽ[�ｽ�ｽv�ｽ�ｽ�ｽ�ｽ`
+*************************************************/
+.group th
+{
+	border: 1px solid #ccc;
+	background-color:#efefef;
+}
+
+#TH_g1 tbody tr td table tbody tr td
+{
+	border:0px;
+	padding: 0px;
+}
+
+/* �ｽ�ｽO�ｽ�ｽ�ｽ�ｽ�ｽ�ｽ[�ｽ�ｽv�ｽ�ｽX�ｽ�ｽe�ｽ�ｽ[�ｽ�ｽ^�ｽ�ｽX�ｽ�ｽ�ｽ�ｽ */
+*[id$='_statusbtn']{
+	width:0px;
+}
+
+/* �ｽ�ｽO�ｽ�ｽ�ｽ�ｽ�ｽ�ｽ[�ｽ�ｽv�ｽ�ｽw�ｽ�ｽb�ｽ�ｽ_�ｽ�ｽ[�ｽ�ｽ�ｽ�ｽ�ｽ�ｽj�ｽ�ｽ�ｽ�ｽ */
+#TH_g1 thead tr th:nth-of-type(2){
+	background-color : #fce8ef;
+}
+
+/* �ｽ�ｽO�ｽ�ｽ�ｽ�ｽ�ｽ�ｽ[�ｽ�ｽv�ｽ�ｽw�ｽ�ｽb�ｽ�ｽ_�ｽ�ｽ[�ｽ�ｽy�ｽ�ｽj�ｽ�ｽ�ｽ�ｽ */
+#TH_g1 thead tr th:nth-of-type(8){
+	background-color : #dfeefc;
+}
+
+/* �ｽ�ｽO�ｽ�ｽ�ｽ�ｽ�ｽ�ｽ[�ｽ�ｽv�ｽ�ｽ@�ｽ�ｽ}�ｽ�ｽE�ｽ�ｽX�ｽ�ｽI�ｽ�ｽ[�ｽ�ｽo�ｽ�ｽ[�ｽ�ｽ�ｽ�ｽ�ｽ�ｽ�瑚レ�ｽ�ｽi */
+#TH_g1 tbody tr td:hover {
+	background-color: rgba(234, 244, 255, 1);
+}
+
+/* �ｽ�ｽ�ｽ�ｽ�ｽ�ｽt */
+*[id$='siddo_day_field']{
+	width:110px;
+}
+*[id$='siddo_day']{
+	font-family:"�ｽ�ｽl�ｽ�ｽr �ｽ�ｽS�ｽ�ｽV�ｽ�ｽb�ｽ�ｽN";
+	font-weight:bold;
+	font-size: 30px;
+}
+
+/* �ｽ�ｽx�ｽ�ｽ�ｽ�ｽ�ｽ�ｽ�ｽ�ｽ */
+*[id$='siddo_holiday_nm_disp_field']{
+	height: 150px;
+	width: 300px;
+}
+
+*[id$='siddo_holiday_nm_disp']{
+	position:relative;
+	TOP: 20px;
+	font-weight:bold;
+	font-size: 22px;
+}
+
+/************************************************
+* �ｽ�ｽA�ｽ�ｽC�ｽ�ｽR�ｽ�ｽ�ｽ�ｽ�ｽ�ｽ{�ｽ�ｽ^�ｽ�ｽ�ｽ�ｽ�ｽ�ｽ�ｽ�ｽ`
+*************************************************/
+/* �ｽ�ｽ{�ｽ�ｽ^�ｽ�ｽ�ｽ�ｽ�ｽ�ｽ�晄慣�ｿ�ｽ */
+button[id$="ACT_ADD"]{
+	background-color: transparent;
+	border:none;
+}
+
+button[id$="ACT_ADD"]:hover{
+	background-color: transparent;
+	border:none;
+}
+
+
+
+/************************************************
+* �ｽ�ｽ{�ｽ�ｽ^�ｽ�ｽ�ｽ�ｽ�ｽ�ｽ�ｽ�ｽ`
+*************************************************/
+*[type='button']
+{
+	height:30px;
+}
+
+.title {
+    display: none;
+}
+
+*[id$='siddo_holiday_nm_disp_field'] {
+    height: 1050px;
+    width: 300px;   
+    margin-top: -20px;
+}
+}

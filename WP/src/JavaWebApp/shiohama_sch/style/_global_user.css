@@ -1,0 +1,88 @@
+/*�{�^���֘A*/
+button[type="button"],button[class="CAL_DIALOG GROUP_BUTTON"],
+button[name="_purchase_date_in_strCalBtn"]{
+	height:40px;
+	font-size:110%;
+	width:120px;
+	color: #ffffff;
+	-moz-appearance: none;
+	-webkit-transition: all .3s;
+	transition: all .3s;
+	background-image: linear-gradient(#9a88bf, #6f4082);
+	text-shadow: 0px 0px 0px rgba(0, 0, 0, 0);
+	/*hover���p��css*/
+	position: relative;
+	z-index: 0;
+	align-items: center;
+	justify-content: center;
+	&::after {
+	position: absolute;
+	z-index: -1;
+    width: 100%;
+	left:0px;
+	top:0px;
+	height: 100%;
+	background: linear-gradient(to bottom, #9a88bf, #6f4082);
+	opacity: 0;
+	transition: opacity 0.5s;
+	content: '';
+	}
+	&:hover:not(.ui-datepicker-trigger){
+		&::after {
+			opacity: 1;
+		}
+	}
+}
+
+/* レベル1ボタンデフォルト */
+.item__BUTTON_ORG {
+	height:30px;
+	width:120px;
+}
+button[type="button"]:disabled{
+	color: #ffffff;
+ 	background: #808080;
+ 	pointer-events:none;
+}
+button[class="ui-datepicker-trigger"]{
+	width:50px;
+}
+/*��������w�b�_�[*/
+/*�^�u�̗v�f*/
+#emp_detail_item,#ms365_item,#docuworks_item,
+#naccs_item,#pc_item,#other_device_item{
+	font-size:140%;
+	display:flex
+}
+#emp_detail_item:not(.tab_active),
+#ms365_item:not(.tab_active),
+#docuworks_item:not(.tab_active),
+#naccs_item:not(.tab_active),
+#pc_item:not(.tab_active),
+#other_device_item:not(.tab_active){
+	position: relative;
+	z-index: 0;
+	align-items: center;
+	justify-content: center;
+	&::after {
+	position: absolute;
+	z-index: -1;
+    width: 100%;
+	height: 100%;
+	border-top-right-radius:0.7em;
+	background: linear-gradient(to bottom, #c6bbdb, #dcc2ff);
+	opacity: 0;
+	transition: opacity 0.5s;
+	content: '';
+	}
+	&:hover {
+		&::after {
+			opacity: 1;
+		}
+	}
+}
+/*�w�b�_�[�̏o�͍��ڂ̗v�f*/
+.sidemp_no_label,.sidemp_name_label,.siddepartment_name_label,
+.sidemp_name_kana_label,.sidmemo_label{
+	text-align:center;
+}

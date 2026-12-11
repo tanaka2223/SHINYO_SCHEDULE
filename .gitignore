@@ -1,0 +1,6 @@
+# Subversion
+.svn/
+
+# ビルド・作業用
+WP/work/
+*.class

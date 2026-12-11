@@ -1,0 +1,26 @@
+#sidemp_name_sei,#sidemp_name_mei,#sidemp_name_kana_sei,
+#sidemp_name_kana_mei,#sidd_memo{
+	width:350px;
+}
+#sidd_department{
+	width:361px;
+}
+.sidemp_no_label,.sidemp_name_sei_label,.sidemp_name_mei_label,
+.sidemp_name_kana_sei_label,.sidemp_name_kana_mei_label,.sidd_department_label{
+	text-align:center;
+}
+[class$="_label"]:not(a){
+	width:100px;
+}
+.sidd_memo_label{
+	position:relative;
+	bottom:3px;
+	width:100px;
+	height:77px !important;
+	text-align:center;
+	height: 80px;
+}
+#sidd_memo_label{
+	position:relative;
+	top:23px;
+}

@@ -1,0 +1,22 @@
+#sidissued_to,#sidaccess_key,#sidcertification_cd1,
+#sidcertification_cd2,#sidnew_logical_terminal,#sidmemo_in{
+	width:350px;
+}
+.sidissued_to_label,.sidaccess_key_label,.sidcertification_cd1_label,
+.sidcertification_cd2_label,.sidnew_logical_terminal_label{
+	text-align:center;
+}
+[class$="_label"]:not(a){
+	width:130px;
+}
+.sidmemo_in_label{
+	position:relative;
+	bottom:3px;
+	height:77px !important;
+	text-align:center;
+	height: 80px;
+}
+#sidmemo_in_label{
+	position:relative;
+	top:23px;
+}
